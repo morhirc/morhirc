@@ -6,15 +6,16 @@ Windows向けツールを中心に、個人でフリーソフトを制作・公�
 
 ## Web Tools
 
-- **[morhirc PDF エディター](https://morhirc.github.io/pdf-editor/)** — ブラウザ上でPDFに文字・画像・図形を追加・編集できる高機能ツール。
-- **[morhirc 画像変換ツール](https://morhirc.github.io/image-converter/)** — ブラウザ上で様々な画像形式を相互変換・圧縮。PDF・EPUBの変換にも対応。
-- **[morhirc Book リーダー](https://morhirc.github.io/bookreader/)** — ブラウザで漫画・小説・電子書籍を快適に閲覧。PDF・EPUB・RARなどに対応。
+- **[morhirc PDF エディター](https://morhirc.github.io/pdf%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E3%83%BC/))** — ブラウザ上でPDFに文字・画像・図形を追加・編集できる高機能ツール。
+- **[morhirc 画像変換ツール](https://morhirc.github.io/%E7%94%BB%E5%83%8F%E5%A4%89%E6%8F%9B%E3%83%84%E3%83%BC%E3%83%AB/))** — ブラウザ上で様々な画像形式を相互変換・圧縮。PDF・EPUBの変換にも対応。
+- **[morhirc Book リーダー](https://morhirc.github.io/book%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC/)** — ブラウザで漫画・小説・電子書籍を快適に閲覧。PDF・EPUB・RARなどに対応。
+- **[morhirc ペイントエディター](https://morhirc.github.io/%E3%83%9A%E3%82%A4%E3%83%B3%E3%83%88%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E3%83%BC/)** — ブラウザ上で描画・画像編集ができるペイントツール。色の透過・置換・アイコン作成にも対応。
 
 ## Software
 
 - **[NetNalyze](https://morhirc.github.io/netnalyze/)** — Network Diagnostic Analyzer for Windows
-- **[Winすっきり](https://morhirc.github.io/winsukkiri/)** — Windows 11を、もっとシンプルに。
-- **[Winの腹の中](https://morhirc.github.io/winnohara/)** — Windows PCの状態確認・トラブル切り分け支援ツール
+- **[Winすっきり](https://morhirc.github.io/win%E3%81%99%E3%81%A3%E3%81%8D%E3%82%8A/)** — Windows 11を、もっとシンプルに。
+- **[Winの腹の中](https://morhirc.github.io/win%E3%81%AE%E8%85%B9%E3%81%AE%E4%B8%AD/)** — Windows PCの状態確認・トラブル切り分け支援ツール
 - **[ChatAttic](https://morhirc.github.io/chatattic/)** — ChatGPTの会話を保存・検索・閲覧
 - **[Maplimo](https://morhirc.github.io/maplimo/)** — Google Maps Timelineの記録をPCで振り返るビューア
 - **[VolScreen](https://morhirc.github.io/volscreen/)** — Windowsの音量変更を画面上にOSD表示
