@@ -13,6 +13,7 @@ Windows向けツールを中心に、個人でフリーソフトを制作・公�
 
 ## Software
 
+- **[PCSoftCopy](https://morhirc.github.io/pcsoftcopy/)** — 今のPCと同じソフトを、まとめてインストール。
 - **[NetNalyze](https://morhirc.github.io/netnalyze/)** — Network Diagnostic Analyzer for Windows
 - **[Winすっきり](https://morhirc.github.io/win%E3%81%99%E3%81%A3%E3%81%8D%E3%82%8A/)** — Windows 11を、もっとシンプルに。
 - **[Winの腹の中](https://morhirc.github.io/win%E3%81%AE%E8%85%B9%E3%81%AE%E4%B8%AD/)** — Windows PCの状態確認・トラブル切り分け支援ツール
