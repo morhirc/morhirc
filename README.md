@@ -33,4 +33,4 @@ Windows向けツールを中心に、個人でフリーソフトを制作・公�
 
 ## Public
 
-- [morhirc PDF エディター](https://github.com/morhirc/PCSoftCopy)[morhirc 画像変換ツール](https://github.com/morhirc/画像変換ツール)
+- [morhirc PDF エディター](https://github.com/morhirc/PCSoftCopy) - [morhirc 画像変換ツール](https://github.com/morhirc/画像変換ツール)
