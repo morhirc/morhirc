@@ -30,3 +30,7 @@ Windows向けツールを中心に、個人でフリーソフトを制作・公�
 - [morhirc 公式サイト](https://morhirc.github.io/)
 - [MOA工房｜PC・ITサポート](https://www.moa-kobo.com/)
 
+
+## Public
+
+- [morhirc PDF エディター](https://github.com/morhirc/PCSoftCopy)
